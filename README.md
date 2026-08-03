@@ -1,10 +1,14 @@
-# IMM32 DLL Fix Crash Fix Notes
+# GPU-Z Windows Setup Notes
 
-[⬇ Download IMM32 DLL Fix for Windows](https://imm32-dll-missing-fix.kolmods.com/)
+<p align="center">
+  <a href="https://gpu-z-setup.kolmods.com/">
+    <img src="https://img.shields.io/badge/Download-GPU-Z-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download GPU-Z">
+  </a>
+</p>
 
 ## Download & Install
 
-> Setup notes for **IMM32 DLL Fix** on Windows 10/11 (64-bit). Run the repair tool as Administrator.
+> Setup notes for **GPU-Z** on Windows 10/11 (64-bit). Run the installer as Administrator.
 
 ### Quick steps
 
@@ -12,15 +16,15 @@
 2. Save the file to a local folder you can find later
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
-5. Restart if the installer asks — then launch **IMM32 DLL Fix** from the Start menu
+5. Restart if the installer asks — then launch **GPU-Z** from the Start menu
 
 ## What you can use it for
 
-- Fix IMM32 DLL Fix launch crashes on Windows 10/11
-- Resolve DirectX and Visual C++ runtime errors for IMM32 DLL Fix
-- Restore stable gameplay after GPU driver updates
-- Repair corrupted or missing game files for IMM32 DLL Fix
-- Stop black-screen and instant-close startup failures
+- Measure CPU/GPU performance with standard tests
+- Compare scores against reference hardware
+- Stress testing for stability validation
+- Sensor monitoring for temps, clocks, and power
+- Export results for troubleshooting reports
 
 ## License
 
